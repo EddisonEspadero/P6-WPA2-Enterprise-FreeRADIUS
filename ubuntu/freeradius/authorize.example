@@ -1,0 +1,5 @@
+estudiante1 Cleartext-Password := "REEMPLAZAR_PASSWORD"
+    Reply-Message := "Bienvenido estudiante1"
+
+estudiante2 Cleartext-Password := "REEMPLAZAR_PASSWORD"
+    Reply-Message := "Bienvenido estudiante2"

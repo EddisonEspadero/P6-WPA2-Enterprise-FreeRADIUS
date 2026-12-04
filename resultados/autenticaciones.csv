@@ -1,0 +1,6 @@
+Escenario;Tramas_EAP;Tramas_EAPOL_Key;Tiempo_EAP_ms;Tiempo_4WH_ms;Tiempo_total_ms;Resultado
+WPA2-Personal;0;4;NA;2.802;54.789;Exitoso
+PEAP-Valido;21;4;152.571;4.484;191.715;Access-Accept
+EAP-TLS-Valido;21;4;174.839;2.698;179.696;Access-Accept
+PEAP-Invalido;19;NA;NA;NA;1210.794;Access-Reject
+EAP-TLS-Revocado;19;NA;NA;NA;1170.604;Access-Reject

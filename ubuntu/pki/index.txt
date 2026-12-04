@@ -1,0 +1,3 @@
+V	290305233614Z		1000	unknown	/C=EC/O=UCuenca-Lab/CN=radius.lab
+V	290305233717Z		1001	unknown	/C=EC/O=UCuenca-Lab/CN=estudiante1
+R	290305233721Z	261204031157Z,unspecified	1002	unknown	/C=EC/O=UCuenca-Lab/CN=estudiante2
